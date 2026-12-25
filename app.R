@@ -6,7 +6,7 @@
 #          Food & Beverages, Daily Grocery, and Home & Kitchen
 #  Theme:  Option 7 — Luxury Black & Gold (Light & Dark Mode)
 #
-#  Authors: Manshi Sharma  & Disha Gautam 
+#  Authors: Manshi Sharma & Disha Gautam 
 #  Institution: Madhav Institute of Technology & Science, Gwalior (M.P.)
 #
 #  Run:  open this file in RStudio and click "Run App"
