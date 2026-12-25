@@ -9,7 +9,7 @@
 #  Authors: MANSHI SHARMA & DISHA GAUTAM
 #  Institution: Madhav Institute of Technology & Science, Gwalior (M.P.)
 #
-#  Run:  open this file in RStudio and click "Run App"
+#  Run:  open this file in RStudio and click "Run App"where
 # ==============================================================================
 
 suppressPackageStartupMessages({
@@ -750,7 +750,7 @@ ui <- page_navbar(
   footer = div(
     class = "app-footer",
     span(icon("graduation-cap"), " SIP Project: E-Commerce Sales Data Analysis Using R  |  ",
-         tags$b("Manshi Sharma (BTEL25O1067)"), " & ", tags$b("Disha Gautam (BTEL25O1044)")),
+         tags$b("Manshi Sharma"), " & ", tags$b("Disha Gautam")),
     span("Madhav Institute of Technology & Science, Gwalior (M.P.)")
   ),
   
