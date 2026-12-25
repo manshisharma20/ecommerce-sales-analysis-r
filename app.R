@@ -30,7 +30,7 @@ suppressPackageStartupMessages({
 DATA_CANDIDATES    <- c("data/ecommerce_sales_dataset.csv", "ecommerce_sales_dataset.csv")
 DEFAULT_CURRENCY   <- "₹"
 CURRENCY_CHOICES   <- c(
-  "₹  Indian Rupee (INR)"  = "Rs.",
+  "Rs.  Indian Rupee (INR)"  = "Rs.",
   "$  US Dollar (USD)"     = "$",
   "€  Euro (EUR)"          = "€",
   "£  British Pound (GBP)" = "£",
