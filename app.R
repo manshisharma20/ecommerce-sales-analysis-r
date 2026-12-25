@@ -30,13 +30,13 @@ suppressPackageStartupMessages({
 DATA_CANDIDATES    <- c("data/ecommerce_sales_dataset.csv", "ecommerce_sales_dataset.csv")
 DEFAULT_CURRENCY   <- "₹"
 CURRENCY_CHOICES   <- c(
-  "₹  Indian Rupee (INR)"  = "₹",
+  "₹  Indian Rupee (INR)"  = "Rs.",
   "$  US Dollar (USD)"     = "$",
   "€  Euro (EUR)"          = "€",
   "£  British Pound (GBP)" = "£",
   "¥  Japanese Yen (JPY)"  = "¥"
 )
-CURRENCY_RATES     <- c("₹" = 1.0, "$" = 0.012, "€" = 0.011, "£" = 0.0095, "¥" = 1.80)
+CURRENCY_RATES     <- c("Rs" = 1.0, "$" = 0.012, "€" = 0.011, "£" = 0.0095, "¥" = 1.80)
 
 VIP_PERCENTILE     <- 0.90
 EXCLUDE_BY_DEFAULT <- "Cancelled"
