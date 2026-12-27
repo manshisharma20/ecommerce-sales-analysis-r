@@ -28,15 +28,15 @@ suppressPackageStartupMessages({
 # 0. CONFIGURATION
 # ==============================================================================
 DATA_CANDIDATES    <- c("data/ecommerce_sales_dataset.csv", "ecommerce_sales_dataset.csv")
-DEFAULT_CURRENCY   <- "₹"
+DEFAULT_CURRENCY   <- "$"
 CURRENCY_CHOICES   <- c(
-  "Rs.  Indian Rupee (INR)"  = "Rs.",
-  "$  US Dollar (USD)"     = "$",
-  "€  Euro (EUR)"          = "€",
-  "£  British Pound (GBP)" = "£",
-  "¥  Japanese Yen (JPY)"  = "¥"
+  "$  US Dollar (USD)"      = "$",
+  "₹  Indian Rupee (INR)"   = "₹",
+  "€  Euro (EUR)"           = "€",
+  "£  British Pound (GBP)"  = "£",
+  "¥  Japanese Yen (JPY)"   = "¥"
 )
-CURRENCY_RATES     <- c("Rs" = 1.0, "$" = 0.012, "€" = 0.011, "£" = 0.0095, "¥" = 1.80)
+CURRENCY_RATES     <- c("$" = 1.0, "₹" = 83.5, "€" = 0.92, "£" = 0.79, "¥" = 150.0)
 
 VIP_PERCENTILE     <- 0.90
 EXCLUDE_BY_DEFAULT <- "Cancelled"
@@ -607,7 +607,7 @@ ui <- page_navbar(
     uiOutput("exec_insight_banner"),
     layout_columns(
       col_widths = c(3, 3, 3, 3), fill = FALSE,
-      kpi_box("Total Revenue",        "kpi_revenue",  "kpi_revenue_sub", "indian-rupee-sign", "vb-blue"),
+      kpi_box("Total Revenue",        "kpi_revenue",  "kpi_revenue_sub", "dollar-sign", "vb-blue"),
       kpi_box("Total Orders",         "kpi_orders",   "kpi_orders_sub",  "cart-shopping",     "vb-navy"),
       kpi_box("Average Order Value",  "kpi_aov",      "kpi_aov_sub",     "receipt",           "vb-emerald"),
       kpi_box("Top Category",         "kpi_topcat",   "kpi_topcat_sub",  "trophy",            "vb-slate")
@@ -769,10 +769,10 @@ ui <- page_navbar(
 # ==============================================================================
 server <- function(input, output, session) {
   
-  active_dataset <- reactiveVal(list(
+ active_dataset <- reactiveVal(list(
     data   = DEFAULT_CLEANED$data,
     log    = DEFAULT_CLEANED$log,
-    source = "Daily-Life Multi-Brand Dataset (3,000 Orders)"
+    source = paste0("E-Commerce Sales Dataset (", comma(nrow(DEFAULT_CLEANED$data)), " Orders)")
   ))
   
   observeEvent(input$upload_csv, {
